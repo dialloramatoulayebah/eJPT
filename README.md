@@ -180,3 +180,107 @@ This is for my learning path.
 - **Day 5**: Web fuzzing + web exploitation
 - **Day 6**: Reporting practice + remediation notes
 - **Day 7**: Review weak areas and repeat labs
+
+## 10-Step Hands-On Practice Guide (Basic to High Level)
+
+> Rule: practice only in legal labs (TryHackMe, Hack The Box, PortSwigger labs, CTF ranges).
+
+### Practice 1 — Linux & Networking Foundations (Beginner)
+- **Why this matters**: Every pentest starts with shell and network basics.
+- **What to practice**:
+  - Linux commands: `pwd`, `ls`, `cd`, `cat`, `grep`, `find`, `chmod`, `curl`, `wget`
+  - Networking: IP, subnet, DNS, ports, TCP/UDP
+- **Where**:
+  - https://tryhackme.com/path/outline/presecurity
+  - https://overthewire.org/wargames/bandit/
+- **Completion goal**: Comfortable navigating Linux and reading network/service output.
+
+### Practice 2 — Passive Recon
+- **Why this matters**: Build target intelligence without touching systems directly.
+- **What to practice**:
+  - WHOIS, DNS records, subdomain discovery basics, technology fingerprinting
+- **Where**:
+  - https://tryhackme.com/room/googledorking
+  - https://tryhackme.com/room/dnsindetail
+- **Completion goal**: Produce a recon note with domain, DNS, and technology stack findings.
+
+### Practice 3 — Active Recon & Nmap Scanning
+- **Why this matters**: Identify live hosts, open ports, and services.
+- **What to practice**:
+  - `nmap -sn`, `nmap -sS -p-`, `nmap -sV -sC`, `nmap -O`
+- **Where**:
+  - https://tryhackme.com/room/furthernmap
+  - https://nmap.org/book/man.html
+- **Completion goal**: Build a clear service map of a target lab machine.
+
+### Practice 4 — Enumeration (Linux/Windows)
+- **Why this matters**: Enumeration reveals the path to access and privilege escalation.
+- **What to practice**:
+  - Linux: users, groups, processes, SUID, scheduled tasks
+  - Windows: users/groups, services, shares, running processes
+- **Where**:
+  - https://tryhackme.com/room/linuxprivesc
+  - https://tryhackme.com/room/windowsprivescarena
+- **Completion goal**: Identify at least 3 potential escalation paths per host.
+
+### Practice 5 — Vulnerability Assessment
+- **Why this matters**: Turn service information into actionable weaknesses.
+- **What to practice**:
+  - `nikto`, `nmap --script vuln`, `searchsploit`
+- **Where**:
+  - https://owasp.org/www-project-web-security-testing-guide/
+  - https://tryhackme.com/room/vulnerabilitycapstone
+- **Completion goal**: Match discovered services to likely CVEs/misconfigurations.
+
+### Practice 6 — Web Fuzzing & Content Discovery
+- **Why this matters**: Hidden endpoints often expose auth bypass or sensitive data.
+- **What to practice**:
+  - `gobuster`, `feroxbuster`, `ffuf`
+- **Where**:
+  - https://tryhackme.com/room/ffuf
+  - https://portswigger.net/web-security
+- **Completion goal**: Find hidden directories/files and prioritize attack surface.
+
+### Practice 7 — Web Exploitation Fundamentals
+- **Why this matters**: Web apps are common real-world pentest targets.
+- **What to practice**:
+  - SQL injection basics, auth logic flaws, session/cookie testing with Burp
+- **Where**:
+  - https://portswigger.net/web-security/sql-injection
+  - https://owasp.org/www-project-top-ten/
+- **Completion goal**: Successfully solve beginner web labs and document exploit steps.
+
+### Practice 8 — Password Attacks & Credential Testing
+- **Why this matters**: Weak credentials remain one of the top compromise vectors.
+- **What to practice**:
+  - Hydra for online attacks, John for offline hash cracking
+- **Where**:
+  - https://tryhackme.com/room/hydra
+  - https://tryhackme.com/room/johntheripper0
+- **Completion goal**: Recover test credentials and validate access safely in lab targets.
+
+### Practice 9 — Exploitation Frameworks & Pivoting (Advanced)
+- **Why this matters**: Real environments require chaining access across segments.
+- **What to practice**:
+  - Metasploit module workflow, local port forwarding, SOCKS proxy pivoting
+- **Where**:
+  - https://www.offsec.com/metasploit-unleashed/
+  - https://academy.hackthebox.com/
+- **Completion goal**: Compromise one machine and reach an internal-only host through pivoting.
+
+### Practice 10 — Full Mini Pentest + Reporting (High Level)
+- **Why this matters**: Expert growth comes from end-to-end execution and communication.
+- **What to practice**:
+  - Scope review, recon, enumeration, exploitation, post-exploitation notes, remediation
+  - Write a professional report (risk, impact, evidence, fix recommendations)
+- **Where**:
+  - https://tryhackme.com/
+  - https://app.hackthebox.com/
+  - https://attack.mitre.org/
+- **Completion goal**: Deliver a complete pentest report with reproducible evidence.
+
+### How to Use These 10 Practices
+- Complete steps in order (1 to 10).
+- Don’t move up until you can explain your findings clearly.
+- Keep one notebook/report per lab: objective, commands used, output, findings, remediation.
+- Re-do failed labs after 1 week to build retention.
