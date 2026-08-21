@@ -33,3 +33,16 @@ This is for my learning path.
    - Linux and command line basics
    - Web application fundamentals
    - Intro to penetration testing methodology
+
+## Crucial Links for Becoming an Expert in Penetration Testing & Ethical Hacking
+
+- **OWASP Top 10** (web risks every pentester must know): https://owasp.org/www-project-top-ten/
+- **OWASP Web Security Testing Guide (WSTG)**: https://owasp.org/www-project-web-security-testing-guide/
+- **NIST Cybersecurity Framework (CSF 2.0)**: https://www.nist.gov/cyberframework
+- **MITRE ATT&CK** (adversary tactics and techniques): https://attack.mitre.org/
+- **PortSwigger Web Security Academy** (hands-on web pentesting labs): https://portswigger.net/web-security
+- **Hack The Box Academy** (structured offensive-security training): https://academy.hackthebox.com/
+- **TryHackMe Learning Paths** (guided beginner-to-advanced labs): https://tryhackme.com/
+- **Kali Linux Tools Documentation**: https://www.kali.org/tools/
+- **Nmap Reference Guide**: https://nmap.org/book/man.html
+- **Metasploit Unleashed**: https://www.offsec.com/metasploit-unleashed/
